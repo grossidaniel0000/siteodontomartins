@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Odonto Martins - Clínica odontológica da Dra. Débora de Oliveira Martins (CRO-RJ). Atendimento personalizado, focado e acolhedor para todas as idades no Rio de Janeiro. Agende sua consulta!">
+    <title>Odonto Martins | Dra. Débora de Oliveira Martins | Clínica Odontológica</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="navbar">
+        <div class="container header-container">
+            <a href="#" class="logo-link" aria-label="Odonto Martins Home">
+                <div class="logo-wrapper">
+                    <img src="https://placehold.co/200x60/4FAFA3/ffffff?text=Odonto+Martins" alt="Odonto Martins Logo" class="logo-img">
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Início</a></li>
+                    <li><a href="#beneficios" class="nav-link">Benefícios</a></li>
+                    <li><a href="#sobre" class="nav-link">A Clínica</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#resultados" class="nav-link">Resultados</a></li>
+                    <li><a href="#diferenciais" class="nav-link">Diferenciais</a></li>
+                    <li><a href="#faq" class="nav-link">Dúvidas</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="https://wa.me/5521972956263?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta%20na%20Odonto%20Martins." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-header" id="header-cta">
+                    <i data-lucide="calendar"></i> Agendar Consulta
+                </a>
+                <button class="hamburger-menu" id="hamburger-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section: Hero -->
+        <section class="hero-section" id="inicio">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-trust">
+                        <i data-lucide="shield-check" class="badge-icon"></i>
+                        <span>Atendimento Personalizado | Dra. Débora O. Martins (CRO-RJ)</span>
+                    </div>
+                    <h1 class="hero-title">Cuidar do seu sorriso é cuidar de você</h1>
+                    <p class="hero-subtitle">Atendimento odontológico completo com atenção, conforto e profissionalismo que você e sua família merecem.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20agendar%20um%20atendimento%20pelo%20WhatsApp." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg btn-whatsapp-shake" id="hero-cta-whatsapp">
+                            <i data-lucide="phone" class="btn-icon"></i> Agendar pelo WhatsApp
+                        </a>
+                        <a href="#sobre" class="btn btn-outline btn-lg" id="hero-cta-more">
+                            Conhecer a clínica
+                        </a>
+                    </div>
+                    
+                    <div class="hero-features">
+                        <div class="hero-feature-item">
+                            <i data-lucide="sparkles" class="feature-icon"></i>
+                            <span>Equipamentos modernos</span>
+                        </div>
+                        <div class="hero-feature-item">
+                            <i data-lucide="heart" class="feature-icon"></i>
+                            <span>Ambiente acolhedor</span>
+                        </div>
+                        <div class="hero-feature-item">
+                            <i data-lucide="award" class="feature-icon"></i>
+                            <span>Doutora Experiente</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-bg"></div>
+                    <img src="https://placehold.co/600x450/DFF4F1/2F7F78?text=Placeholder:+Fam%C3%ADlia+Sorrindo" alt="Família feliz e sorridente cuidando da saúde bucal com a Odonto Martins" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Benefícios -->
+        <section class="benefits-section" id="beneficios">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Por que escolher cuidar do sorriso?</span>
+                    <h2 class="section-title">Benefícios de um Sorriso Saudável</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon-wrapper">
+                            <i data-lucide="activity" class="benefit-icon"></i>
+                        </div>
+                        <h3 class="benefit-title">Mais saúde</h3>
+                        <p class="benefit-desc">Prevenção de doenças bucais que impactam diretamente a saúde e o bem-estar do seu corpo inteiro.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon-wrapper">
+                            <i data-lucide="smile" class="benefit-icon"></i>
+                        </div>
+                        <h3 class="benefit-title">Mais autoestima</h3>
+                        <p class="benefit-desc">Volte a sorrir para as fotos, conversar sem insegurança e se orgulhar da harmonia do seu sorriso.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon-wrapper">
+                            <i data-lucide="coffee" class="benefit-icon"></i>
+                        </div>
+                        <h3 class="benefit-title">Mais conforto</h3>
+                        <p class="benefit-desc">Tratamentos precisos que eliminam dores, incômodos e a sensibilidade ao comer ou beber.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon-wrapper">
+                            <i data-lucide="trending-up" class="benefit-icon"></i>
+                        </div>
+                        <h3 class="benefit-title">Mais qualidade de vida</h3>
+                        <p class="benefit-desc">Melhora na mastigação, mais firmeza ao falar e a tranquilidade de saber que sua saúde bucal está bem cuidada.</p>
+                    </div>
+                </div>
+                
+                <div class="section-footer-cta text-center">
+                    <a href="https://wa.me/5521972956263?text=Olá!%20Quero%20conquistar%20mais%20saúde%20e%20autoestima%20para%20meu%20sorriso." target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="benefits-cta">
+                        <i data-lucide="message-square"></i> Quero Melhorar Meu Sorriso
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Sobre a Clínica -->
+        <section class="about-section" id="sobre">
+            <div class="container about-container">
+                <div class="about-image-wrapper">
+                    <div class="about-image-decor"></div>
+                    <img src="https://placehold.co/500x600/DFF4F1/2F7F78?text=Placeholder:+Dra.+D%C3%A9bora" alt="Dra. Débora de Oliveira Martins sorrindo em seu consultório odontológico" class="about-img">
+                </div>
+                
+                <div class="about-content">
+                    <span class="section-subtitle">Confiança e Proximidade</span>
+                    <h2 class="section-title">Sobre a Dra. Débora Martins</h2>
+                    <div class="section-divider align-left"></div>
+                    
+                    <p class="about-text">
+                        A <strong>Odonto Martins</strong> busca oferecer um atendimento odontológico focado no paciente. Liderada pela <strong>Dra. Débora de Oliveira Martins (CRO-RJ)</strong>, nossa clínica se dedica a aliar competência técnica a um atendimento acolhedor e personalizado.
+                    </p>
+                    
+                    <p class="about-text">
+                        Acreditamos que cada paciente é único. Por isso, dedicamos o tempo necessário para ouvir suas necessidades, planejar tratamentos personalizados e garantir que você se sinta confortável, seguro e respeitado em cada etapa do processo.
+                    </p>
+                    
+                    <div class="about-badges">
+                        <div class="about-badge-item">
+                            <div class="badge-icon-box">
+                                <i data-lucide="check-circle-2"></i>
+                            </div>
+                            <div>
+                                <h4>Atendimento Personalizado</h4>
+                                <p>Foco total no seu bem-estar físico e emocional.</p>
+                            </div>
+                        </div>
+                        <div class="about-badge-item">
+                            <div class="badge-icon-box">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <div>
+                                <h4>Dra. Débora Martins</h4>
+                                <p>Inscrição ativa no Conselho Regional de Odontologia (CRO-RJ).</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://wa.me/5521972956263?text=Olá%20Dra.%20Débora,%20gostaria%20de%20tirar%20uma%20dúvida." target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="about-cta">
+                        <i data-lucide="message-circle"></i> Falar com a Dra. Débora
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Serviços -->
+        <section class="services-section" id="servicos">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Nossas Especialidades</span>
+                    <h2 class="section-title">Tratamentos Completos Para Você</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-description max-w-600">Oferecemos soluções modernas e eficazes para prevenir, recuperar e manter a saúde bucal de toda a família.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Clínica Geral -->
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i data-lucide="stethoscope" class="service-icon"></i>
+                        </div>
+                        <h3 class="service-title">Clínica Geral</h3>
+                        <p class="service-desc">Limpezas, check-up preventivo, restaurações e tratamentos fundamentais para manter seus dentes fortes e saudáveis.</p>
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20a%20Consulta%20de%20Clínica%20Geral." target="_blank" rel="noopener noreferrer" class="service-link">
+                            Saber mais <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tratamento de Canal -->
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i data-lucide="activity" class="service-icon"></i>
+                        </div>
+                        <h3 class="service-title">Tratamento de Canal</h3>
+                        <p class="service-desc">Procedimento focado em salvar dentes comprometidos e aliviar o incômodo do paciente de forma cuidadosa.</p>
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Tratamento%20de%20Canal." target="_blank" rel="noopener noreferrer" class="service-link">
+                            Saber mais <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Próteses -->
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i data-lucide="smile" class="service-icon"></i>
+                        </div>
+                        <h3 class="service-title">Próteses</h3>
+                        <p class="service-desc">Reabilitação oral sob medida (fixa ou móvel). Recupere a estética e a capacidade de mastigação com segurança.</p>
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Próteses." target="_blank" rel="noopener noreferrer" class="service-link">
+                            Saber mais <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Implantes -->
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i data-lucide="award" class="service-icon"></i>
+                        </div>
+                        <h3 class="service-title">Implantes</h3>
+                        <p class="service-desc">Substituição permanente e segura de dentes ausentes com pinos de titânio e coroas idênticas aos dentes naturais.</p>
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Implantes%20Dentários." target="_blank" rel="noopener noreferrer" class="service-link">
+                            Saber mais <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Ortodontia -->
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i data-lucide="chevrons-up-down" class="service-icon"></i>
+                        </div>
+                        <h3 class="service-title">Ortodontia</h3>
+                        <p class="service-desc">Aparelhos ortodônticos modernos para alinhar seus dentes, corrigir a mordida e harmonizar seu sorriso de forma eficaz.</p>
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20Aparelho%20Ortodôntico." target="_blank" rel="noopener noreferrer" class="service-link">
+                            Saber mais <i data-lucide="arrow-right" class="arrow-icon"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="section-footer-cta text-center">
+                    <a href="https://wa.me/5521972956263?text=Olá,%20gostaria%20de%20tirar%20dúvidas%20sobre%20os%20serviços%20da%20Odonto%20Martins." target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="services-cta">
+                        <i data-lucide="phone"></i> Agendar Avaliação Pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Resultados (Prova Visual) -->
+        <section class="results-section" id="resultados">
+            <div class="container results-container">
+                <div class="results-info">
+                    <span class="section-subtitle">Transformação Real</span>
+                    <h2 class="section-title">Resultados que Devolvem a Alegria de Sorrir</h2>
+                    <div class="section-divider align-left"></div>
+                    <p class="results-desc">
+                        A prótese dentária ajuda a recuperar a estética e funções importantes da boca. Veja os benefícios de substituir uma prótese antiga ou inadequada por uma nova e sob medida:
+                    </p>
+                    
+                    <ul class="results-benefits-list">
+                        <li>
+                            <div class="bullet-icon-box">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <div>
+                                <strong>Mais conforto:</strong> Sem machucados ou instabilidade ao mastigar.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon-box">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <div>
+                                <strong>Melhor mastigação:</strong> Eficiência total para comer o que você mais gosta.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon-box">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <div>
+                                <strong>Harmonia do sorriso:</strong> Dentes com formato, cor e proporção mais adequados e naturais.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="bullet-icon-box">
+                                <i data-lucide="check"></i>
+                            </div>
+                            <div>
+                                <strong>Segurança ao falar:</strong> Esqueça o medo da prótese se deslocar enquanto conversa.
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20para%20prótese." target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="results-cta">
+                        <i data-lucide="calendar"></i> Agendar Minha Transformação
+                    </a>
+                </div>
+                
+                <div class="results-visual">
+                    <p class="slider-hint">Arraste a barra para comparar o Antes e Depois</p>
+                    <div class="slider-container">
+                        <!-- Imagem do Depois (Fundo) -->
+                        <div class="img-container background-img">
+                            <img src="https://placehold.co/600x450/DFF4F1/2F7F78?text=Depois+(Pr%C3%B3tese+Nova)" alt="Depois - Prótese Dentária Nova e Natural">
+                            <span class="image-label after-label">Depois (Prótese Nova)</span>
+                        </div>
+                        <!-- Imagem do Antes (Sobreposição) -->
+                        <div class="img-container foreground-img" id="slider-foreground">
+                            <img src="https://placehold.co/600x450/F5F7F7/718096?text=Antes+(Pr%C3%B3tese+Antiga)" alt="Antes - Prótese Dentária Desgastada">
+                            <span class="image-label before-label">Antes (Prótese Antiga)</span>
+                        </div>
+                        <!-- Controle deslizante -->
+                        <input type="range" min="0" max="100" value="50" class="slider-bar" id="before-after-range" aria-label="Ajustar comparação de sorriso antes e depois">
+                        <!-- Botão visual da barra -->
+                        <div class="slider-line" id="slider-divider-line">
+                            <div class="slider-handle">
+                                <i data-lucide="chevrons-left-right" class="handle-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Diferenciais -->
+        <section class="differentials-section" id="diferenciais">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Nosso Padrão de Cuidado</span>
+                    <h2 class="section-title">Por que Nossos Pacientes nos Recomendam?</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="differentials-grid">
+                    <div class="diff-card">
+                        <div class="diff-header">
+                            <div class="diff-icon-box">
+                                <i data-lucide="heart" class="diff-icon"></i>
+                            </div>
+                            <h3 class="diff-title">Atendimento Personalizado</h3>
+                        </div>
+                        <p class="diff-desc">Aqui, você é tratado com carinho, paciência e atenção total. Criamos um plano de tratamento respeitando o seu ritmo e suas necessidades.</p>
+                    </div>
+                    
+                    <div class="diff-card">
+                        <div class="diff-header">
+                            <div class="diff-icon-box">
+                                <i data-lucide="settings" class="diff-icon"></i>
+                            </div>
+                            <h3 class="diff-title">Equipamentos Modernos</h3>
+                        </div>
+                        <p class="diff-desc">Utilizamos técnicas atualizadas e materiais de qualidade para buscar os melhores resultados em nossos tratamentos, visando o conforto do paciente.</p>
+                    </div>
+                    
+                    <div class="diff-card">
+                        <div class="diff-header">
+                            <div class="diff-icon-box">
+                                <i data-lucide="home" class="diff-icon"></i>
+                            </div>
+                            <h3 class="diff-title">Ambiente Confortável</h3>
+                        </div>
+                        <p class="diff-desc">Um consultório planejado para o seu relaxamento. Desde a recepção até a cadeira do dentista, você se sentirá acolhido e tranquilo.</p>
+                    </div>
+                    
+                    <div class="diff-card">
+                        <div class="diff-header">
+                            <div class="diff-icon-box">
+                                <i data-lucide="user" class="diff-icon"></i>
+                            </div>
+                            <h3 class="diff-title">Foco no Paciente</h3>
+                        </div>
+                        <p class="diff-desc">Nosso maior objetivo é ver você sorrir com segurança. Esclarecemos todas as suas dúvidas antes de iniciar qualquer procedimento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: CTA Forte -->
+        <section class="cta-strong-section">
+            <div class="container cta-strong-container">
+                <div class="cta-strong-content">
+                    <h2 class="cta-strong-title">Não espere o problema piorar!</h2>
+                    <p class="cta-strong-text">Pequenos incômodos podem se tornar tratamentos mais complexos se não forem cuidados a tempo. Dê o primeiro passo para a sua saúde bucal hoje mesmo.</p>
+                    <a href="https://wa.me/5521972956263?text=Olá!%20Não%20quero%20esperar%20meu%20problema%20piorar.%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg btn-whatsapp-shake" id="cta-strong-whatsapp">
+                        <i data-lucide="message-square" class="btn-icon"></i> Falar no WhatsApp agora
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: FAQ -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Dúvidas Frequentes</span>
+                    <h2 class="section-title">Respondemos Suas Perguntas</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="faq-accordion">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Precisa agendar a consulta com antecedência?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim, recomendamos agendar com antecedência para que a Dra. Débora reserve o tempo adequado para o seu atendimento, mantendo nosso padrão de atenção personalizada e cuidado.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>A clínica atende crianças?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Atendemos pacientes de todas as idades, inclusive crianças. Nossa equipe é preparada para receber os pequenos com total paciência, ludicidade e carinho, ajudando a criar uma relação positiva com o dentista desde cedo.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quais são as formas de pagamento aceitas?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Aceitamos pagamentos via PIX, dinheiro, cartões de débito e parcelamento nos cartões de crédito. Facilitamos as condições de pagamento para que você possa realizar o seu tratamento com tranquilidade.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Quanto tempo dura o tratamento odontológico?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>A duração do tratamento varia muito de acordo com o caso específico e as necessidades de cada paciente. Após uma avaliação completa na primeira consulta, elaboramos um plano personalizado contendo a estimativa de tempo necessária.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-footer-cta text-center">
+                    <p>Tem outra dúvida? Nós ajudamos você.</p>
+                    <a href="https://wa.me/5521972956263?text=Olá!%20Tenho%20uma%20dúvida%20sobre%20os%20tratamentos." target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="faq-whatsapp-link">
+                        <i data-lucide="help-circle"></i> Tirar Dúvida no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Contato -->
+        <section class="contact-section" id="contato">
+            <div class="container contact-container">
+                <div class="contact-info-panel">
+                    <span class="section-subtitle">Fale Conosco</span>
+                    <h2 class="section-title">Estamos Prontos para Ajudar</h2>
+                    <div class="section-divider align-left"></div>
+                    
+                    <p class="contact-intro">Entre em contato para tirar dúvidas, saber mais sobre convênios ou agendar sua visita à clínica. Responderemos o mais rápido possível.</p>
+                    
+                    <div class="contact-details">
+                        <!-- Telefone -->
+                        <div class="contact-item">
+                            <div class="contact-icon-box">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-text-box">
+                                <h4>Telefones Fixo</h4>
+                                <p><a href="tel:+552124521534">(21) 2452-1534</a></p>
+                                <p><a href="tel:+552130870239">(21) 3087-0239</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp -->
+                        <div class="contact-item">
+                            <div class="contact-icon-box contact-whatsapp-box">
+                                <i data-lucide="message-square"></i>
+                            </div>
+                            <div class="contact-text-box">
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20falar%20com%20a%20recepção%20da%20Odonto%20Martins." target="_blank" rel="noopener noreferrer" class="highlight-link">(21) 97295-6263</a></p>
+                            </div>
+                        </div>
+                        
+                        <!-- Instagram -->
+                        <div class="contact-item">
+                            <div class="contact-icon-box contact-instagram-box">
+                                <i data-lucide="instagram"></i>
+                            </div>
+                            <div class="contact-text-box">
+                                <h4>Instagram</h4>
+                                <p><a href="https://instagram.com/odontomartins131" target="_blank" rel="noopener noreferrer">@odontomartins131</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-action-wrapper">
+                        <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20falar%20com%20vocês." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" id="contact-panel-whatsapp">
+                            <i data-lucide="phone-call"></i> Iniciar Conversa
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-map-panel">
+                    <div class="map-wrapper">
+                        <!-- Iframe do mapa do Google -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14701.37894982613!2d-43.344485!3d-22.9015947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9bda3e2c650fcb%3A0xe54d3cd53086eb01!2sRio%20de%20Janeiro%20-%20RJ!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Localização da Clínica Odonto Martins no Rio de Janeiro"
+                            id="google-map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <img src="https://placehold.co/200x60/4FAFA3/ffffff?text=Odonto+Martins" alt="Odonto Martins Logo" class="footer-logo">
+                <p class="footer-tagline">Cuidado, acolhimento e profissionalismo para transformar e proteger o seu sorriso.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#sobre">A Clínica</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#resultados">Resultados</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-info">
+                <h4>Aspectos Legais</h4>
+                <p>Clínica Odonto Martins Ltda.</p>
+                <p>Responsável Técnica: Dra. Débora de Oliveira Martins</p>
+                <p>Inscrição: CRO-RJ (Conselho Regional de Odontologia do Rio de Janeiro)</p>
+                <p class="copyright">&copy; 2026 Odonto Martins. Todos os direitos reservados. Desenvolvido com carinho.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão de WhatsApp Fixo Flutuante -->
+    <a href="https://wa.me/5521972956263?text=Olá!%20Gostaria%20de%20agendar%20um%20atendimento%20pelo%20WhatsApp%20flutuante." class="whatsapp-floating-btn" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" id="whatsapp-float">
+        <i data-lucide="message-circle" class="whatsapp-float-icon"></i>
+        <span class="tooltip-text">Agende sua consulta</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
